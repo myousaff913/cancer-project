@@ -1,5 +1,7 @@
 # Lung Cancer Risk Prediction Platform
 
+- https://cancer-project.streamlit.app/
+
 A modular, research-oriented Streamlit application for lung cancer risk estimation using the supplied tabular dataset.
 
 ## Run locally
