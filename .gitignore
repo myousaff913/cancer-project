@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# Streamlit runtime
+.streamlit/*.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Training caches and logs
+catboost_info/
+.artifacts/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local build artifacts
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,40 @@
+{
+  "model_name": "logistic_baseline",
+  "model_type": "LogisticRegression",
+  "label_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "split_seed": 42,
+  "train_rows": 35000,
+  "validation_rows": 7500,
+  "test_rows": 7500,
+  "threshold": 0.5221468249519255,
+  "test_metrics": {
+    "accuracy": 0.6509333333333334,
+    "precision": 0.8252950230887635,
+    "recall_sensitivity": 0.624175397749321,
+    "specificity": 0.7097186700767263,
+    "f1": 0.7107821475916924,
+    "roc_auc": 0.7345374568987049,
+    "threshold": 0.5221468249519255,
+    "true_negative": 1665,
+    "false_positive": 681,
+    "false_negative": 1937,
+    "true_positive": 3217
+  },
+  "feature_columns": [
+    "age",
+    "gender",
+    "pack_years",
+    "radon_exposure",
+    "asbestos_exposure",
+    "secondhand_smoke_exposure",
+    "copd_diagnosis",
+    "alcohol_consumption",
+    "family_history"
+  ],
+  "identifier_excluded": "patient_id",
+  "disclaimer": "Educational and research use only; not a clinical diagnosis.",
+  "sklearn_version": "1.8.0"
+}

@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+  font-family: "Manrope", sans-serif;
+}
+
+:root {
+  --navy: #102A43;
+  --medical-teal: #159E91;
+  --light-teal: #42D6C5;
+  --white: #FFFFFF;
+  --soft-grey: #F3F7FA;
+  --alert-red: #E52552;
+  --background: #FFFFFF;
+  --surface: #F3F7FA;
+  --text: #102A43;
+  --muted: #4F6476;
+  --accent: #159E91;
+  --accent-light: #42D6C5;
+  --border: #D8E3EA;
+}
+
+.stApp {
+  background: var(--background);
+  color: var(--text);
+}
+
+[data-testid="stHeader"] {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] {
+  background: var(--navy);
+  border-right: 1px solid var(--navy);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+  color: var(--white);
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavSeparator"] {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"] {
+  color: rgba(255, 255, 255, 0.82);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"]:hover,
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="page"] {
+  color: var(--white);
+  background: rgba(66, 214, 197, 0.14);
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="page"] span {
+  color: var(--light-teal);
+}
+
+h1, h2, h3 {
+  color: var(--text);
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.block-container {
+  max-width: 1180px;
+  padding-top: 2.25rem;
+  padding-bottom: 3rem;
+}
+
+.metric-card,
+.app-card,
+[data-testid="stMetric"] {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.metric-card,
+.app-card {
+  padding: 18px;
+  min-height: 112px;
+}
+
+.metric-card .label,
+.app-card .label,
+[data-testid="stMetricLabel"] {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.metric-card .value,
+[data-testid="stMetricValue"] {
+  color: var(--navy);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.disclaimer {
+  background: var(--soft-grey);
+  border-left: 3px solid var(--medical-teal);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 12px 14px;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+  border: 1px solid var(--medical-teal);
+  border-radius: 6px;
+  color: var(--medical-teal);
+  background: var(--white);
+  min-height: 42px;
+  font-weight: 700;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+  border-color: var(--light-teal);
+  color: var(--navy);
+  background: rgba(66, 214, 197, 0.10);
+}
+
+.stButton > button[kind="primary"] {
+  background: var(--medical-teal);
+  border-color: var(--medical-teal);
+  color: var(--white);
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-baseweb="select"] > div,
+[data-testid="stFileUploader"] {
+  border-color: var(--border);
+  background: var(--white);
+  color: var(--text);
+}
+
+[data-testid="stProgress"] > div > div > div {
+  background: var(--medical-teal);
+}
+
+[data-testid="stNotification"] {
+  border-radius: 6px;
+}
+
+[data-testid="stAlert"] {
+  border-radius: 6px;
+}
+
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--white);
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--white);
+}
+
+.reference-hero,
+.assessment-header {
+  background: linear-gradient(135deg, #102A43 0%, #1B3D5C 58%, #102A43 100%);
+  border: 1px solid rgba(66, 214, 197, 0.12);
+  border-radius: 16px;
+  color: var(--white);
+  padding: 28px;
+  margin: 8px 0 20px;
+  box-shadow: 0 16px 36px rgba(16, 42, 67, 0.16);
+}
+
+.reference-hero h1,
+.assessment-header h1 {
+  color: var(--white);
+  font-size: 38px;
+  line-height: 1.08;
+  margin: 24px 0 8px;
+}
+
+.reference-hero > p,
+.assessment-header > p {
+  color: #C8D6E2;
+  font-size: 16px;
+  margin: 0;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  gap: 10px;
+}
+
+.brand-row.compact {
+  margin-bottom: 4px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(66, 214, 197, 0.38);
+  border-radius: 8px;
+  background: rgba(66, 214, 197, 0.10);
+  color: var(--light-teal);
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.brand-name {
+  color: var(--white);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ai-badge {
+  margin-left: auto;
+  color: var(--light-teal);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero-result,
+.live-result {
+  margin-top: 24px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.hero-result-label {
+  color: #AFC3D4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-result-status {
+  color: var(--light-teal);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 8px 0;
+}
+
+.live-probability {
+  color: var(--white);
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.hero-result-note {
+  color: #C8D6E2;
+  font-size: 13px;
+}
+
+.patient-overview {
+  margin-top: 8px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  padding: 18px 20px 8px;
+}
+
+.overview-title {
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.overview-divider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  padding: 12px 20px 16px;
+  color: var(--muted);
+}
+
+.overview-divider span {
+  height: 8px;
+  background: var(--medical-teal);
+  border-radius: 999px;
+}
+
+.overview-divider small {
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .block-container {
+    padding: 1.25rem 1rem 2.5rem;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .reference-hero,
+  .assessment-header {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .reference-hero h1,
+  .assessment-header h1 {
+    font-size: 30px;
+  }
+
+  .brand-name {
+    font-size: 17px;
+  }
+
+  .hero-result-status {
+    font-size: 28px;
+  }
+
+  .patient-overview {
+    padding: 16px 16px 8px;
+  }
+
+  .overview-divider {
+    padding: 12px 16px 14px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .metric-card,
+  .app-card,
+  [data-testid="stMetric"] {
+    min-height: 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
